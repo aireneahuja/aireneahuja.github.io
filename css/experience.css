@@ -17,12 +17,14 @@
     color: black;/* set the text color to black here */
     font-family: Arial, Helvetica, sans-serif;/* set the font here */
     text-align: left;/* set the text alignment here */
+    margin-right: 10rem;
    }
 
   footer {
     margin-top: 2rem;
     margin-bottom: 2rem;
     text-align: center;
+    height: 3rem;
   }
 
   h1 {
@@ -34,7 +36,7 @@
 
   h2 {
     color: #523F8A;
-    margin-botton: 1rem;
+    margin-bottom: 1rem;
     margin-top: 2rem;
     margin-left: 12rem;
    }
@@ -63,16 +65,15 @@
     text-align: right;
   }
 
-
   hr {
-    margin-bottom: 3rem;
-    margin-top: 3rem;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
   }
 
   p {
-    margin-left: 20rem;
-    margin-right: 10rem;
-
+    margin-left: 18rem;
+    margin-right: 2rem;
+    font-size: small;
 
   }
 
